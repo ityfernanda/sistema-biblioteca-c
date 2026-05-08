@@ -1,8 +1,8 @@
-# Sistema de Biblioteca em C 💻
+# Sistema de Biblioteca em C 
 
 Projeto desenvolvido em linguagem C com funcionalidades de cadastro, listagem, busca, edição e exclusão de livros.
 
-## 🚀 Funcionalidades
+## Funcionalidades
 
 - Cadastro de livros
 - Listagem de livros
@@ -10,6 +10,6 @@ Projeto desenvolvido em linguagem C com funcionalidades de cadastro, listagem, b
 - Edição de livros
 - Exclusão de livros
 
-## 📚 Objetivo
+## Objetivo
 
 Praticar lógica de programação, manipulação de structs, vetores e organização de código em C.
